@@ -1,0 +1,17 @@
+{
+  "name": "pages-helper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cloudflare Pages helper MCP for publishing rendered content",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "mcp-core": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "@types/bun": "^1.3.10",
+    "typescript": "^5.9.3"
+  }
+}
